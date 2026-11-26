@@ -156,16 +156,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Built with love for families and friends supporting their loved ones
 - Special thanks to the React community for excellent documentation
 
-## 📞 Support
-
-If you have questions or need help:
-
-- Open an [issue](https://github.com/yourusername/circle-of-care/issues)
-- Email: your-email@example.com
-- Twitter: [@yourusername](https://twitter.com/yourusername)
-
----
-
 **Made with 💙 for families everywhere**
 
 *"In the circle of care, no one stands alone."*
